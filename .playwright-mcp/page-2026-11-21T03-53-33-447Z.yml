@@ -1,0 +1,30 @@
+- generic [ref=e281]:
+  - generic [ref=e282]:
+    - banner [ref=e283]:
+      - generic [ref=e284]:
+        - generic [ref=e285]:
+          - button "Open Menu" [ref=e286] [cursor=pointer]
+          - img "Open Menu" [ref=e287]
+        - generic [ref=e288]: Swag Labs
+        - button "Cart, empty" [ref=e291]
+      - button "Back to products" [ref=e294] [cursor=pointer]
+    - main [ref=e295]:
+      - generic [ref=e297]:
+        - img "Sauce Labs Fleece Jacket" [ref=e299]
+        - generic [ref=e300]:
+          - generic [ref=e301]: Sauce Labs Fleece Jacket
+          - generic [ref=e302]: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.
+          - generic [ref=e303]: $49.99
+          - button "Add to cart" [ref=e304] [cursor=pointer]
+  - contentinfo [ref=e305]:
+    - list [ref=e306]:
+      - listitem [ref=e307]:
+        - link "X" [ref=e308] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e309]:
+        - link "Facebook" [ref=e310] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e311]:
+        - link "LinkedIn" [ref=e312] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e313]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
